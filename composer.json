@@ -1,0 +1,61 @@
+{
+    "name": "authensure/authensure-php",
+    "description": "Official PHP SDK for Authensure - Electronic signature and document authentication platform",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "authensure",
+        "esignature",
+        "electronic-signature",
+        "document-signing",
+        "api",
+        "sdk"
+    ],
+    "authors": [
+        {
+            "name": "Authensure",
+            "email": "support@authensure.app",
+            "homepage": "https://authensure.app"
+        }
+    ],
+    "homepage": "https://github.com/Authensure/authensure-php",
+    "support": {
+        "issues": "https://github.com/Authensure/authensure-php/issues",
+        "source": "https://github.com/Authensure/authensure-php"
+    },
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0",
+        "psr/http-message": "^1.0 || ^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "phpstan/phpstan": "^1.0",
+        "squizlabs/php_codesniffer": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Authensure\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Authensure\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpstan": "phpstan analyse src --level=8",
+        "cs-check": "phpcs --standard=PSR12 src",
+        "cs-fix": "phpcbf --standard=PSR12 src"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
